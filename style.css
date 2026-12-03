@@ -206,7 +206,7 @@ body{
 }
 @media (max-width: 768px) {
     #map-container {
-        width: 65vw;
+        width: 50vw;
         height: auto;
         right: 2vw;
         bottom: 2vh;
@@ -219,5 +219,9 @@ body{
         height: auto;
         display: block;
         object-fit: contain;
+    }
+
+    #guess-button {
+        bottom: 12vh;
     }
 }
