@@ -25,14 +25,12 @@ body{
     opacity 0.3s ease;  /* fast for hover */
 }
 #map-container:hover {
-    transform: scale(1.9);
+    width: auto;
+    height: 70vh;
+    max-width: 90vw;
+    transform: scale(1);
     opacity: 1;
-    transition:
-        transform 0.3s ease,
-        opacity 0.3s ease;
-    cursor: pointer;
 }
-
 #map-container.active {
   left: 50%;
 
