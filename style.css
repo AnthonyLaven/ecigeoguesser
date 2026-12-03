@@ -8,28 +8,32 @@ body{
 }
 
 #map-container {
-  z-index: 20;
-  border: 5px solid black;
-  position: fixed;
-  bottom: 0;
-  right: 4vw; /*0.5vw*/
+    z-index: 20;
+    border: 5px solid black;
+    position: fixed;
+    bottom: 0;
+    right: 4vw;
+    width: 25vw;
+    height: auto;
+    opacity: 0.5;
 
-  width: 25vw;
-  height: auto;
-  opacity: 0.5;
-
-  transform-origin: bottom right; /* scale from corner */
-  transform: scale(1);
-  transition: /* transition controls how fast both the opacity and transform changes will be when transitioning INTO this version*/
-    transform 0.5s ease,  /* slow for fullscreen */
-    opacity 0.3s ease;  /* fast for hover */
-}
-#map-container:hover {
-    width: auto;
-    height: 70vh;
-    max-width: 90vw;
+    transform-origin: bottom right;
     transform: scale(1);
+
+    transition:
+        transform 0.5s ease,
+        opacity 0.3s ease;
+}
+
+#map-container:hover {
+    transform: scale(1.9);
     opacity: 1;
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+
+    cursor: pointer;
 }
 #map-container.active {
   left: 50%;
@@ -202,9 +206,17 @@ body{
 }
 @media (max-width: 768px) {
     #map-container {
-        width: 60vw;
+        width: 70vw;
+        height: auto;
         right: 2vw;
         bottom: 2vh;
         opacity: 1;
+    }
+
+    #map-container .map {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
     }
 }
