@@ -206,11 +206,12 @@ body{
 }
 @media (max-width: 768px) {
     #map-container {
-        width: 70vw;
+        width: 65vw;
         height: auto;
         right: 2vw;
         bottom: 2vh;
         opacity: 1;
+        box-sizing: border-box;
     }
 
     #map-container .map {
