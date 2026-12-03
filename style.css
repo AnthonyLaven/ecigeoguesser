@@ -26,7 +26,7 @@ body{
 }
 
 #map-container:hover {
-  transform: scale(1.9); /* hover scale */
+  transform: scale(2.5); /* hover scale */
   opacity: 1;
   transition: /* transition controls how fast both the opacity and transform changes will be when transitioning INTO this version*/
     transform 0.3s ease,
@@ -203,4 +203,17 @@ body{
     border-radius: 50%; /* Makes the square div a circle */
     /* Centers the dot exactly at the given x/y coordinates */
     transform: translate(-50%, -50%);
+}
+/* Mobile devices */
+@media (max-width: 768px) {
+    #map-container {
+        width: 65vw;
+        right: 2vw;
+        bottom: 2vh;
+        opacity: 1;
+    }
+
+    #map-container:hover {
+        transform: scale(1.4);
+    }
 }
