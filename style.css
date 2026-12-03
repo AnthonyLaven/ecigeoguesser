@@ -225,7 +225,7 @@ body{
 
     /* Guess button */
     #guess-button {
-        bottom: 12vh;
+        bottom: 40vh;
     }
 
     /* Map after submitting a guess */
@@ -233,7 +233,7 @@ body{
         width: 90vw;
         max-width: 90vw;
         left: 50%;
-        top: 5vh;
+        top: 15vh;
         bottom: auto;
 
         transform: translateX(-50%) scale(1);
