@@ -205,6 +205,8 @@ body{
     transform: translate(-50%, -50%);
 }
 @media (max-width: 768px) {
+
+    /* Normal map before guessing */
     #map-container {
         width: 50vw;
         height: auto;
@@ -221,7 +223,54 @@ body{
         object-fit: contain;
     }
 
+    /* Guess button */
     #guess-button {
-        bottom: 36vh;
+        bottom: 12vh;
+    }
+
+    /* Map after submitting a guess */
+    #map-container.active {
+        width: 90vw;
+        max-width: 90vw;
+        left: 50%;
+        top: 5vh;
+        bottom: auto;
+
+        transform: translateX(-50%) scale(1);
+        transform-origin: top center;
+
+        border: none;
+    }
+
+    #map-container.active .map {
+        width: 100%;
+        height: auto;
+        max-height: 60vh;
+        object-fit: contain;
+    }
+
+    /* Results popup */
+    #after-guess-info {
+        box-sizing: border-box;
+        width: calc(100vw - 32px);
+        max-width: 420px;
+
+        left: 50%;
+        bottom: 3vh;
+        transform: translateX(-50%);
+
+        padding: 12px;
+        border-radius: 16px;
+        text-align: center;
+    }
+
+    #after-guess-info h1 {
+        font-size: 1.4rem;
+        margin: 8px 0;
+    }
+
+    #after-guess-info h3 {
+        font-size: 1.1rem;
+        margin: 8px 0;
     }
 }
